@@ -1,0 +1,10 @@
+store_platform,arm,verified,pixel_install_rate
+Custom site,Day-based,621,0.3864734299516908
+Custom site,Holdout,626,0.33386581469648563
+Custom site,Stall-triggered,655,0.5053435114503817
+Shopify,Day-based,1409,0.7196593328601846
+Shopify,Holdout,1449,0.6970324361628709
+Shopify,Stall-triggered,1483,0.7545515846257586
+WooCommerce,Day-based,541,0.5970425138632163
+WooCommerce,Holdout,495,0.5333333333333333
+WooCommerce,Stall-triggered,521,0.7159309021113244

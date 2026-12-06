@@ -1,0 +1,5 @@
+arm,relevance,emails,share_of_arm_emails,unsubscribe_rate
+Day-based,Already done,4054,0.23668846333489024,0.021460286137148496
+Day-based,Current step,5083,0.2967655301261093,0.0033444816053511705
+Day-based,Not reached yet,7991,0.46654600653900047,0.01989738455762733
+Stall-triggered,Current step,6591,1.0,0.004551661356395084
