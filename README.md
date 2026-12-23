@@ -1,16 +1,16 @@
 # When should an ad platform message a new advertiser?
 
-**In one line:** messages sent when advertisers got stuck led to 56% more first campaigns that work than messages sent on a fixed schedule, with 62% fewer emails.
+**In one line:** messaging advertisers when they got stuck led to 56% more working first campaigns than messaging them on set days, and it took 62% fewer emails.
 
-Fernway Ads is a made-up ad platform for online stores. To start, an advertiser verifies the business, installs a tracking pixel, adds payment and launches a campaign. Over six months, 9,000 new advertisers were randomly given no onboarding emails, emails on set days, or emails when stuck on a step.
+Fernway Ads is a made-up ad platform for online stores. To get started, an advertiser verifies the business, installs a tracking pixel, adds payment and launches a campaign. Over six months, 9,000 new advertisers were put into three random groups. One got no onboarding emails, one got emails on set days, and one got an email when they were stuck on a step.
 
 ## What I found
 
-- **The pixel is the big hurdle.** It loses more new advertisers than any other step. Two in three custom-built stores never get past it
-- **Set-day emails only moved launches.** Launches rose from 34% to 41%, while campaigns that worked went from 16% to 17%
-- **Emails sent when stuck got the most campaigns working.** 26% of those advertisers had a working first campaign, and each signup spent \$334 more over 90 days than with set-day emails
-- **Wrong-step emails cost more later.** 70% of set-day emails were about a step the advertiser wasn't on. They were five times as likely to lose a subscriber, and an unsubscribed advertiser can't get a win-back email months later
-- **Setup calls pay most for big stores.** A call added \$2,056 of spend for the largest stores and \$387 for the smallest
+- **The pixel is where most people get stuck.** It loses more new advertisers than any other step, and two in three custom-built stores never get past it
+- **Emails on set days got more launches, but that's about it.** Launches went from 34% to 41%. Campaigns that worked only went from 16% to 17%
+- **Emails sent when someone was stuck got the most campaigns working.** 26% of those advertisers had a working first campaign. Each signup also spent \$334 more over 90 days than with set-day emails
+- **Emailing people about the wrong step costs you later.** 70% of set-day emails were about a step the advertiser wasn't on. Those were five times as likely to lose a subscriber, and once someone unsubscribes you can't win them back by email months later
+- **Setup calls are worth the most with big stores.** A call added \$2,056 of spend for the largest stores and \$387 for the smallest
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/01_working_campaigns_by_approach_dark.png">
@@ -28,13 +28,13 @@ Fernway Ads is a made-up ad platform for online stores. To start, an advertiser 
 
 ## What I'd do
 
-1. **Send messages when someone is stuck,** about that step only, and judge the program by first campaigns that work, since launches can rise with no gain in spend ([trigger spec](docs/trigger_spec.md))
+1. **Message people when they're stuck,** and only about that step. Judge it by first campaigns that work, because launches can go up while spend stays the same ([trigger spec](docs/trigger_spec.md))
 2. **Give setup calls to the biggest stores first.** With 25 calls a month, that adds about \$162K of ad spend a year
-3. **Keep 5% of new advertisers as a comparison group.** It costs about \$587K of ad spend a year. Without it, nobody can measure what the program adds once the test ends
+3. **Always leave out 5% of new advertisers to compare against.** That costs about \$587K of ad spend a year, but without it nobody can tell what the emails add once the test is over
 
 ## Why it matters
 
-At 18,000 signups a year, emails sent when stuck add about \$6.0M of ad spend over set-day emails (likely \$1.1M to \$10.7M). Set-day emails would also lock about \$183K a year of win-back spend behind unsubscribes.
+At 18,000 signups a year, emailing people when they're stuck adds about \$6.0M of ad spend over set-day emails (likely \$1.1M to \$10.7M). Set-day emails would also put about \$183K a year of win-back spend out of reach, because those people have unsubscribed.
 
 ## Words used here
 
